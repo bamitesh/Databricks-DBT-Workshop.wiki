@@ -1,3 +1,14 @@
+#Welcome to the Databricks DBT Workshop !!
+Each page contains the code snippets used in the .sql and .yml files within the dbt project.
+
+
+## dbt Core
+
+- ### [Initializing our dbt Project](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/Initializing-our-dbt-Project)
+- ### [dbt Core Demo - Building dbt Projects Locally](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/dbt-Core-Demo-%E2%80%90-Building-dbt-Projects-Locally)
+- ### [dbt Core Demo - Adding a Prod Target Environment](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/dbt-Core-Demo-%E2%80%90-Adding-a-Prod-Target-Environment)
+
+
 ## Models
 
 - ### [First Look at dbt Models](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/First-Look-at-dbt-Models)
@@ -61,8 +72,3 @@
 - ### [Adding Descriptions to the Documentation](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/Adding-Descriptions-to-the-Documentation)
 - ### [Hooks](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/Hooks)
 
-## dbt Core
-
-- ### [Initializing our dbt Project](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/Initializing-our-dbt-Project)
-- ### [dbt Core Demo - Building dbt Projects Locally](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/dbt-Core-Demo-%E2%80%90-Building-dbt-Projects-Locally)
-- ### [dbt Core Demo - Adding a Prod Target Environment](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/dbt-Core-Demo-%E2%80%90-Adding-a-Prod-Target-Environment)
