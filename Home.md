@@ -1,5 +1,5 @@
 # Welcome to the Databricks DBT Workshop !!
-# Each page contains the code snippets used in the .sql and .yml files within the dbt project.
+### Each page contains the code snippets used in the .sql and .yml files within the dbt project.
 
 
 ## dbt Core
