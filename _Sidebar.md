@@ -2,6 +2,14 @@
 
 Each page contains the code snippets used in the .sql and .yml files within the dbt project.
 
+## Prerequisites to this workshop
+
+- ### [Setup your Environment](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/Prerequisites)
+
+## Introduction to Dbt
+
+- ### [Intro](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/Introduction)
+
 ## dbt Core
 
 - ### [Initializing our dbt Project](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/Initializing-our-dbt-Project)
