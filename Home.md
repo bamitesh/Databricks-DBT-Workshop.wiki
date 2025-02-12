@@ -1,5 +1,14 @@
-# Welcome to the Databricks DBT Workshop !!
-### Each page contains the code snippets used in the .sql and .yml files within the dbt project.
+#Welcome to the Databricks DBT Workshop !
+
+Each page contains the code snippets used in the .sql and .yml files within the dbt project.
+
+## Prerequisites to this workshop
+
+- ### [Setup your Environment](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/Prerequisites)
+
+## Introduction to Dbt
+
+- ### [Intro](https://github.com/bamitesh/Databricks-DBT-Workshop/wiki/Introduction)
 
 
 ## dbt Core
